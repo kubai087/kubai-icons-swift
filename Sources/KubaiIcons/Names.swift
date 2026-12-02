@@ -5363,5 +5363,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.20.1"
+    public static let version = "0.21.0"
 }
