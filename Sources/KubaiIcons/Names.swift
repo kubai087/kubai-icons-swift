@@ -1065,6 +1065,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case fileImageSearch = "file-image-search"
     case fileImageSync = "file-image-sync"
     case fileImageSparkle = "file-image-sparkle"
+    case filePdf = "file-pdf"
     case fileSpreadsheet = "file-spreadsheet"
     case fileSpreadsheetPlus = "file-spreadsheet-plus"
     case fileSpreadsheetMinus = "file-spreadsheet-minus"
@@ -1201,6 +1202,11 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case flagAlert = "flag-alert"
     case flagOff = "flag-off"
     case flame
+    case flashcards
+    case flashcardsPlus = "flashcards-plus"
+    case flashcardsCheck = "flashcards-check"
+    case flashcardsClock = "flashcards-clock"
+    case flashcardsSparkle = "flashcards-sparkle"
     case flashlight
     case flask
     case flaskSparkle = "flask-sparkle"
@@ -2361,6 +2367,8 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case rssPlus = "rss-plus"
     case rssCheck = "rss-check"
     case rssOff = "rss-off"
+    case rubyText = "ruby-text"
+    case rubyTextOff = "ruby-text-off"
     case ruler
     case runningShoe = "running-shoe"
     case safe
@@ -2796,6 +2804,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case textCursor = "text-cursor"
     case textSelect = "text-select"
     case textSize = "text-size"
+    case textSplit = "text-split"
     case theater
     case thermometer
     case thermometerPlus = "thermometer-plus"
@@ -5397,5 +5406,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.22.0"
+    public static let version = "0.23.0"
 }
