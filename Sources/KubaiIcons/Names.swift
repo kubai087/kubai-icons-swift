@@ -138,6 +138,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case banknoteRight = "banknote-right"
     case banknoteSync = "banknote-sync"
     case banknoteClock = "banknote-clock"
+    case barberPole = "barber-pole"
+    case barberPoleCheck = "barber-pole-check"
+    case barberPoleClock = "barber-pole-clock"
+    case barberPoleHeart = "barber-pole-heart"
     case barcodeScanner = "barcode-scanner"
     case barcodeScannerCheck = "barcode-scanner-check"
     case barcodeScannerX = "barcode-scanner-x"
@@ -763,6 +767,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case crashSensorCheck = "crash-sensor-check"
     case crashSensorX = "crash-sensor-x"
     case crashSensorAlert = "crash-sensor-alert"
+    case creamJar = "cream-jar"
+    case creamJarPlus = "cream-jar-plus"
+    case creamJarCheck = "cream-jar-check"
+    case creamJarHeart = "cream-jar-heart"
     case creditCard = "credit-card"
     case creditCardPlus = "credit-card-plus"
     case creditCardMinus = "credit-card-minus"
@@ -1371,6 +1379,9 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case gumballMachine = "gumball-machine"
     case gumballMachineHeart = "gumball-machine-heart"
     case gumballMachineStar = "gumball-machine-star"
+    case hairClipper = "hair-clipper"
+    case hairClipperCheck = "hair-clipper-check"
+    case hairClipperPlus = "hair-clipper-plus"
     case hairDryer = "hair-dryer"
     case hammer
     case hammock
@@ -1755,6 +1766,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case mailsDown = "mails-down"
     case mailsRight = "mails-right"
     case mailsLock = "mails-lock"
+    case makeupBrush = "makeup-brush"
+    case makeupBrushPlus = "makeup-brush-plus"
+    case makeupBrushCheck = "makeup-brush-check"
+    case makeupBrushHeart = "makeup-brush-heart"
     case mapPin = "map-pin"
     case mapPinPlus = "map-pin-plus"
     case mapPinMinus = "map-pin-minus"
@@ -2243,6 +2258,9 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case protractor
     case pudding
     case puddingHeart = "pudding-heart"
+    case pumpBottle = "pump-bottle"
+    case pumpBottlePlus = "pump-bottle-plus"
+    case pumpBottleCheck = "pump-bottle-check"
     case puzzle
     case puzzlePlus = "puzzle-plus"
     case puzzleMinus = "puzzle-minus"
@@ -2656,6 +2674,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case stickyNotesCheck = "sticky-notes-check"
     case stickyNotesX = "sticky-notes-x"
     case stickyNotesStar = "sticky-notes-star"
+    case stoneStack = "stone-stack"
+    case stoneStackPlus = "stone-stack-plus"
+    case stoneStackCheck = "stone-stack-check"
+    case stoneStackHeart = "stone-stack-heart"
     case stool
     case stop
     case stopwatch
@@ -3317,6 +3339,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case cornerDownRight = "corner-down-right"
     case cornerUpLeft = "corner-up-left"
     case cpu
+    case creamJar = "cream-jar"
     case creditCard = "credit-card"
     case crop
     case crosshair
@@ -3520,6 +3543,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case lightbulb
     case lighthouse
     case link
+    case lipstick
     case listChecks = "list-checks"
     case listOrdered = "list-ordered"
     case listTodo = "list-todo"
@@ -3563,6 +3587,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case microwave
     case milk
     case minimize
+    case mirror
     case modem
     case monitorCheck = "monitor-check"
     case monitorPlay = "monitor-play"
@@ -3584,6 +3609,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case musicLibrary = "music-library"
     case musicPlayer = "music-player"
     case music
+    case nailPolish = "nail-polish"
     case nail
     case navigation
     case network
@@ -3620,6 +3646,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case pen
     case pencil
     case percent
+    case perfume
     case personStanding = "person-standing"
     case phoneCall = "phone-call"
     case phoneIncoming = "phone-incoming"
@@ -3681,6 +3708,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case reply
     case retroComputer = "retro-computer"
     case rewind
+    case ringLight = "ring-light"
     case road
     case rocket
     case rollingPin = "rolling-pin"
@@ -4284,6 +4312,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case coins
     case columns2 = "columns-2"
     case columns
+    case comb
     case command
     case compassDrawing = "compass-drawing"
     case compass
@@ -4551,6 +4580,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case gripVertical = "grip-vertical"
     case grip
     case group
+    case hairDryer = "hair-dryer"
     case hammer
     case handGrab = "hand-grab"
     case handTap = "hand-tap"
@@ -4673,6 +4703,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case lineStyle = "line-style"
     case link2 = "link-2"
     case link
+    case lipstick
     case listCheck = "list-check"
     case listChecks = "list-checks"
     case listMinus = "list-minus"
@@ -4806,6 +4837,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case musicOff = "music-off"
     case musicPlayer = "music-player"
     case music
+    case nailPolish = "nail-polish"
     case nail
     case navigationOff = "navigation-off"
     case navigation
@@ -4875,6 +4907,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case pencil
     case pentagon
     case percent
+    case perfume
     case personRunning = "person-running"
     case personStanding = "person-standing"
     case personWalking = "person-walking"
@@ -4962,6 +4995,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case replyAll = "reply-all"
     case reply
     case rewind
+    case ringLight = "ring-light"
     case road
     case robotVacuum = "robot-vacuum"
     case rocket
@@ -5363,5 +5397,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.21.1"
+    public static let version = "0.22.0"
 }
