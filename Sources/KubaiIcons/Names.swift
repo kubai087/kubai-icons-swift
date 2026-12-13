@@ -695,6 +695,9 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case coinsClock = "coins-clock"
     case columns
     case comb
+    case combinationLock = "combination-lock"
+    case combinationLockCheck = "combination-lock-check"
+    case combinationLockX = "combination-lock-x"
     case command
     case compassDrawing = "compass-drawing"
     case compass
@@ -1597,6 +1600,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case kanbanCheck = "kanban-check"
     case kayak
     case kettle
+    case keyCard = "key-card"
+    case keyCardCheck = "key-card-check"
+    case keyCardX = "key-card-x"
+    case keyCardLock = "key-card-lock"
     case keyRound = "key-round"
     case keyRoundPlus = "key-round-plus"
     case keyRoundCheck = "key-round-check"
@@ -2073,6 +2080,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case parkingMeter = "parking-meter"
     case parking
     case partyPopper = "party-popper"
+    case passkey
+    case passkeyCheck = "passkey-check"
+    case passkeyPlus = "passkey-plus"
+    case passkeyX = "passkey-x"
     case passport
     case passportCheck = "passport-check"
     case passportX = "passport-x"
@@ -2449,6 +2460,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case sdCardLock = "sd-card-lock"
     case sdCardSync = "sd-card-sync"
     case search
+    case securityKey = "security-key"
+    case securityKeyCheck = "security-key-check"
+    case securityKeyX = "security-key-x"
+    case securityKeyPlus = "security-key-plus"
     case seedPacket = "seed-packet"
     case seesaw
     case send
@@ -2486,6 +2501,11 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case sharePlus = "share-plus"
     case shell
     case shieldCheck = "shield-check"
+    case shieldUser = "shield-user"
+    case shieldUserCheck = "shield-user-check"
+    case shieldUserX = "shield-user-x"
+    case shieldUserAlert = "shield-user-alert"
+    case shieldUserLock = "shield-user-lock"
     case shield
     case shieldPlus = "shield-plus"
     case shieldMinus = "shield-minus"
@@ -3001,6 +3021,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case vacuumClock = "vacuum-clock"
     case vacuumCog = "vacuum-cog"
     case variable
+    case vault
+    case vaultCheck = "vault-check"
+    case vaultLock = "vault-lock"
+    case vaultX = "vault-x"
     case vhsTape = "vhs-tape"
     case vhsTapePlus = "vhs-tape-plus"
     case vhsTapeCheck = "vhs-tape-check"
@@ -3231,6 +3255,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case brackets
     case bread
     case brickPhone = "brick-phone"
+    case brickWall = "brick-wall"
     case bridge
     case briefcase
     case bringToFront = "bring-to-front"
@@ -3334,6 +3359,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case coins
     case columns
     case comb
+    case combinationLock = "combination-lock"
     case command
     case compass
     case component
@@ -3532,6 +3558,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case kettle
     case kettlebell
     case keyCard = "key-card"
+    case keyRound = "key-round"
     case key
     case keyboard
     case ladder
@@ -3564,6 +3591,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case lockKeyhole = "lock-keyhole"
     case lockOpen = "lock-open"
     case lock
+    case locker
     case logIn = "log-in"
     case logOut = "log-out"
     case luggage
@@ -3750,6 +3778,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case sdCard = "sd-card"
     case searchSparkle = "search-sparkle"
     case search
+    case securityKey = "security-key"
     case sendHorizontal = "send-horizontal"
     case send
     case serverRack = "server-rack"
@@ -3790,6 +3819,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case sliders
     case slideshow
     case smartBulb = "smart-bulb"
+    case smartLock = "smart-lock"
     case smartphoneCharging = "smartphone-charging"
     case smartphone
     case smile
@@ -4322,6 +4352,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case columns2 = "columns-2"
     case columns
     case comb
+    case combinationLock = "combination-lock"
     case command
     case compassDrawing = "compass-drawing"
     case compass
@@ -4664,6 +4695,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case invoice
     case iron
     case italic
+    case itemTracker = "item-tracker"
     case iterationCcw = "iteration-ccw"
     case iterationCw = "iteration-cw"
     case joystick
@@ -4892,6 +4924,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case panelsRightBottom = "panels-right-bottom"
     case panelsTopLeft = "panels-top-left"
     case panorama
+    case paperShredder = "paper-shredder"
     case paperclip
     case parachute
     case parallelogram
@@ -5031,6 +5064,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case scanBarcode = "scan-barcode"
     case scanEye = "scan-eye"
     case scanFace = "scan-face"
+    case scanFingerprint = "scan-fingerprint"
     case scanLine = "scan-line"
     case scanQr = "scan-qr"
     case scanSearch = "scan-search"
@@ -5053,6 +5087,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case searchX = "search-x"
     case search
     case section
+    case securityKey = "security-key"
     case semicircle
     case sendHorizontal = "send-horizontal"
     case sendToBack = "send-to-back"
@@ -5119,6 +5154,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case slidersVertical = "sliders-vertical"
     case sliders
     case slideshow
+    case smartLock = "smart-lock"
     case smartSpeaker = "smart-speaker"
     case smartphoneCharging = "smartphone-charging"
     case smartphoneNfc = "smartphone-nfc"
@@ -5406,5 +5442,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.23.1"
+    public static let version = "0.24.0"
 }
