@@ -590,11 +590,17 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case chocolateBarHeart = "chocolate-bar-heart"
     case chocolateBarPlus = "chocolate-bar-plus"
     case circleAlert = "circle-alert"
+    case circleChat = "circle-chat"
     case circleCheck = "circle-check"
     case circleDot = "circle-dot"
     case circleHelp = "circle-help"
+    case circleMail = "circle-mail"
+    case circleMic = "circle-mic"
     case circleMinus = "circle-minus"
+    case circlePhone = "circle-phone"
     case circlePlus = "circle-plus"
+    case circleSend = "circle-send"
+    case circleVideo = "circle-video"
     case circleX = "circle-x"
     case circle
     case clapperboard
@@ -5442,5 +5448,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.26.0"
+    public static let version = "0.27.0"
 }
