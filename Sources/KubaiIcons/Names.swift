@@ -16,6 +16,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case activityCheck = "activity-check"
     case activityAlert = "activity-alert"
     case activitySearch = "activity-search"
+    case adultContent = "adult-content"
     case airConditioner = "air-conditioner"
     case airConditionerCog = "air-conditioner-cog"
     case airConditionerClock = "air-conditioner-clock"
@@ -656,6 +657,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case cloudX = "cloud-x"
     case cloudLock = "cloud-lock"
     case cloudSync = "cloud-sync"
+    case cloudBackup = "cloud-backup"
     case cloudAlert = "cloud-alert"
     case cloudSearch = "cloud-search"
     case cloudCog = "cloud-cog"
@@ -3179,6 +3181,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case accessibility
     case actionCamera = "action-camera"
     case activity
+    case adultContent = "adult-content"
     case airConditioner = "air-conditioner"
     case airplay
     case alarmClockCheck = "alarm-clock-check"
@@ -3346,16 +3349,23 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case clipboard
     case clockCheck = "clock-check"
     case clock
+    case cloudAlert = "cloud-alert"
+    case cloudBackup = "cloud-backup"
     case cloudCheck = "cloud-check"
+    case cloudCog = "cloud-cog"
     case cloudDownload = "cloud-download"
     case cloudFog = "cloud-fog"
     case cloudLightning = "cloud-lightning"
+    case cloudLock = "cloud-lock"
     case cloudMoon = "cloud-moon"
+    case cloudOff = "cloud-off"
     case cloudRain = "cloud-rain"
     case cloudSnow = "cloud-snow"
     case cloudSunRain = "cloud-sun-rain"
     case cloudSun = "cloud-sun"
+    case cloudSync = "cloud-sync"
     case cloudUpload = "cloud-upload"
+    case cloudX = "cloud-x"
     case cloud
     case clover
     case cocktail
@@ -3999,6 +4009,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case accessibility
     case activity
     case ad
+    case adultContent = "adult-content"
     case airConditioner = "air-conditioner"
     case airplayAudio = "airplay-audio"
     case airplay
@@ -4328,16 +4339,20 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case clockPlus = "clock-plus"
     case clock
     case closedCaption = "closed-caption"
+    case cloudAlert = "cloud-alert"
     case cloudBackup = "cloud-backup"
     case cloudCheck = "cloud-check"
+    case cloudCog = "cloud-cog"
     case cloudDownload = "cloud-download"
     case cloudDrizzle = "cloud-drizzle"
     case cloudFog = "cloud-fog"
     case cloudHail = "cloud-hail"
     case cloudLightningRain = "cloud-lightning-rain"
     case cloudLightning = "cloud-lightning"
+    case cloudLock = "cloud-lock"
     case cloudMoonRain = "cloud-moon-rain"
     case cloudMoon = "cloud-moon"
+    case cloudOff = "cloud-off"
     case cloudRainHeavy = "cloud-rain-heavy"
     case cloudRainWind = "cloud-rain-wind"
     case cloudRain = "cloud-rain"
@@ -4345,7 +4360,9 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case cloudSnow = "cloud-snow"
     case cloudSunRain = "cloud-sun-rain"
     case cloudSun = "cloud-sun"
+    case cloudSync = "cloud-sync"
     case cloudUpload = "cloud-upload"
+    case cloudX = "cloud-x"
     case cloud
     case clouds
     case clover
@@ -5448,5 +5465,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.28.2"
+    public static let version = "0.29.0"
 }
