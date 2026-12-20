@@ -5456,6 +5456,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case wrench
     case wristwatch
     case xRay = "x-ray"
+    case xSmall = "x-small"
     case x
     case zapOff = "zap-off"
     case zap
@@ -5465,5 +5466,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.29.0"
+    public static let version = "0.30.0"
 }
