@@ -4186,6 +4186,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case bringToFront = "bring-to-front"
     case broomSparkles = "broom-sparkles"
     case brushCleaning = "brush-cleaning"
+    case brush
     case bugOff = "bug-off"
     case bugPlay = "bug-play"
     case bug
@@ -4377,6 +4378,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case comb
     case combinationLock = "combination-lock"
     case command
+    case compass3 = "compass-3"
     case compassDrawing = "compass-drawing"
     case compass
     case component
@@ -5014,6 +5016,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case playlist
     case plugZap = "plug-zap"
     case plug
+    case plusSmall = "plus-small"
     case plusSquare = "plus-square"
     case plus
     case podcast
@@ -5104,6 +5107,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case screwdriver
     case scroll
     case sdCard = "sd-card"
+    case searchAi = "search-ai"
     case searchCheck = "search-check"
     case searchCode = "search-code"
     case searchSlash = "search-slash"
@@ -5121,6 +5125,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case serverNas = "server-nas"
     case serverRack = "server-rack"
     case server
+    case settingsHexagon = "settings-hexagon"
     case settings
     case shapes
     case share2 = "share-2"
@@ -5466,5 +5471,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.30.0"
+    public static let version = "0.31.0"
 }
