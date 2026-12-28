@@ -3033,6 +3033,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case vaultCheck = "vault-check"
     case vaultLock = "vault-lock"
     case vaultX = "vault-x"
+    case vernierCaliper = "vernier-caliper"
     case vhsTape = "vhs-tape"
     case vhsTapePlus = "vhs-tape-plus"
     case vhsTapeCheck = "vhs-tape-check"
@@ -5671,5 +5672,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.35.2"
+    public static let version = "0.36.0"
 }
