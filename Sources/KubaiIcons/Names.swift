@@ -5217,6 +5217,8 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case rotate3d = "rotate-3d"
     case rotateCcw = "rotate-ccw"
     case rotateCw = "rotate-cw"
+    case rotateToLandscape = "rotate-to-landscape"
+    case rotateToPortrait = "rotate-to-portrait"
     case routeAi = "route-ai"
     case route
     case router
@@ -5672,5 +5674,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.39.1"
+    public static let version = "0.40.0"
 }
