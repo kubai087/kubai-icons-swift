@@ -22,16 +22,24 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case airConditionerClock = "air-conditioner-clock"
     case airConditionerCheck = "air-conditioner-check"
     case airConditionerOff = "air-conditioner-off"
+    case airFryer = "air-fryer"
     case airPurifier = "air-purifier"
     case airPurifierCheck = "air-purifier-check"
     case airPurifierClock = "air-purifier-clock"
     case airPurifierCog = "air-purifier-cog"
+    case airQualityMonitor = "air-quality-monitor"
+    case airQualityMonitorCheck = "air-quality-monitor-check"
+    case airQualityMonitorX = "air-quality-monitor-x"
+    case airQualityMonitorAlert = "air-quality-monitor-alert"
+    case airQualityMonitorCog = "air-quality-monitor-cog"
     case alarmClock = "alarm-clock"
     case alarmClockPlus = "alarm-clock-plus"
     case alarmClockMinus = "alarm-clock-minus"
     case alarmClockCheck = "alarm-clock-check"
     case alarmClockX = "alarm-clock-x"
     case alarmClockOff = "alarm-clock-off"
+    case alarmLog = "alarm-log"
+    case alarmRule = "alarm-rule"
     case album
     case albumPlus = "album-plus"
     case albumCheck = "album-check"
@@ -45,6 +53,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case alignJustify = "align-justify"
     case alignLeft = "align-left"
     case alignRight = "align-right"
+    case allowlist
     case alphabetBlocks = "alphabet-blocks"
     case ambulance
     case americanFootball = "american-football"
@@ -54,6 +63,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case antennaOff = "antenna-off"
     case anvil
     case aperture
+    case apiGateway = "api-gateway"
     case appWindow = "app-window"
     case appWindowPlus = "app-window-plus"
     case appWindowX = "app-window-x"
@@ -64,6 +74,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case appleHeart = "apple-heart"
     case applePlus = "apple-plus"
     case appleCheck = "apple-check"
+    case approval
     case arcadeMachine = "arcade-machine"
     case arcadeMachineStar = "arcade-machine-star"
     case archive
@@ -422,6 +433,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case campStove = "camp-stove"
     case camperVan = "camper-van"
     case campfire
+    case canaryRelease = "canary-release"
     case candle
     case candleHeart = "candle-heart"
     case candyCane = "candy-cane"
@@ -604,6 +616,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case circleVideo = "circle-video"
     case circleX = "circle-x"
     case circle
+    case circuitBreaker = "circuit-breaker"
     case clapperboard
     case clapperboardPlus = "clapperboard-plus"
     case clapperboardCheck = "clapperboard-check"
@@ -706,6 +719,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case combinationLock = "combination-lock"
     case combinationLockCheck = "combination-lock-check"
     case combinationLockX = "combination-lock-x"
+    case commandDownlink = "command-downlink"
     case command
     case compassDrawing = "compass-drawing"
     case compass
@@ -713,6 +727,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case componentPlus = "component-plus"
     case componentCheck = "component-check"
     case componentX = "component-x"
+    case conditionBranch = "condition-branch"
     case constructionCrane = "construction-crane"
     case contactBook = "contact-book"
     case contactBookPlus = "contact-book-plus"
@@ -747,6 +762,11 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case contractSearch = "contract-search"
     case contractSync = "contract-sync"
     case contractSparkle = "contract-sparkle"
+    case controlPanel = "control-panel"
+    case controlPanelCheck = "control-panel-check"
+    case controlPanelAlert = "control-panel-alert"
+    case controlPanelLock = "control-panel-lock"
+    case controlPanelCog = "control-panel-cog"
     case controlUnit = "control-unit"
     case controlUnitCheck = "control-unit-check"
     case controlUnitX = "control-unit-x"
@@ -838,6 +858,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case dartboard
     case dartboardCheck = "dartboard-check"
     case dartboardStar = "dartboard-star"
+    case dataCollection = "data-collection"
+    case dataForwarding = "data-forwarding"
+    case dataScreen = "data-screen"
+    case dataUsage = "data-usage"
     case database
     case databasePlus = "database-plus"
     case databaseMinus = "database-minus"
@@ -848,6 +872,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case databaseSync = "database-sync"
     case databaseCog = "database-cog"
     case databaseAlert = "database-alert"
+    case dehumidifier
     case dentalChair = "dental-chair"
     case deskLamp = "desk-lamp"
     case deskLampOff = "desk-lamp-off"
@@ -863,6 +888,19 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case desktopDown = "desktop-down"
     case desktopSparkle = "desktop-sparkle"
     case detective
+    case deviceCalibration = "device-calibration"
+    case deviceDiagnosis = "device-diagnosis"
+    case deviceGroup = "device-group"
+    case deviceInspection = "device-inspection"
+    case deviceKey = "device-key"
+    case deviceMap = "device-map"
+    case deviceOffline = "device-offline"
+    case deviceOnline = "device-online"
+    case devicePairing = "device-pairing"
+    case deviceProvisioning = "device-provisioning"
+    case deviceRestart = "device-restart"
+    case deviceShadow = "device-shadow"
+    case deviceSimulator = "device-simulator"
     case dialPad = "dial-pad"
     case dialPadX = "dial-pad-x"
     case diamond
@@ -870,6 +908,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case digitalPet = "digital-pet"
     case digitalPetHeart = "digital-pet-heart"
     case digitalPetPlus = "digital-pet-plus"
+    case digitalTwin = "digital-twin"
     case disc
     case discPlus = "disc-plus"
     case discCheck = "disc-check"
@@ -891,6 +930,12 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case doorOpenCheck = "door-open-check"
     case doorOpenX = "door-open-x"
     case doorOpenLock = "door-open-lock"
+    case doorSensor = "door-sensor"
+    case doorSensorCheck = "door-sensor-check"
+    case doorSensorX = "door-sensor-x"
+    case doorSensorAlert = "door-sensor-alert"
+    case doorSensorCog = "door-sensor-cog"
+    case doorSensorOff = "door-sensor-off"
     case door
     case doorLock = "door-lock"
     case doorCheck = "door-check"
@@ -910,6 +955,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case dressHeart = "dress-heart"
     case dressStar = "dress-star"
     case drill
+    case driverManager = "driver-manager"
     case drone
     case dronePlus = "drone-plus"
     case droneCheck = "drone-check"
@@ -934,9 +980,17 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case earbudsCheck = "earbuds-check"
     case earbudsX = "earbuds-x"
     case earbudsBolt = "earbuds-bolt"
+    case edgeComputing = "edge-computing"
     case egg
     case eggPlus = "egg-plus"
     case eject
+    case electricityMeter = "electricity-meter"
+    case electricityMeterCheck = "electricity-meter-check"
+    case electricityMeterX = "electricity-meter-x"
+    case electricityMeterAlert = "electricity-meter-alert"
+    case electricityMeterBolt = "electricity-meter-bolt"
+    case electricityMeterClock = "electricity-meter-clock"
+    case energyAnalysis = "energy-analysis"
     case equalizer
     case equalizerCog = "equalizer-cog"
     case equalizerCheck = "equalizer-check"
@@ -949,6 +1003,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case evChargerCheck = "ev-charger-check"
     case evChargerClock = "ev-charger-clock"
     case evChargerAlert = "ev-charger-alert"
+    case eventLog = "event-log"
     case expand
     case export
     case externalLink = "external-link"
@@ -956,6 +1011,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case eye
     case eyeOff = "eye-off"
     case faceMask = "face-mask"
+    case factoryReset = "factory-reset"
     case factory
     case factoryCheck = "factory-check"
     case factoryX = "factory-x"
@@ -975,6 +1031,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case feather
     case fence
     case ferrisWheel = "ferris-wheel"
+    case fieldbus
     case fileArchive = "file-archive"
     case fileArchivePlus = "file-archive-plus"
     case fileArchiveMinus = "file-archive-minus"
@@ -1195,6 +1252,8 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case fireHydrant = "fire-hydrant"
     case fireTruck = "fire-truck"
     case fireplace
+    case firmwareUpdate = "firmware-update"
+    case firmware
     case firstAid = "first-aid"
     case firstAidPlus = "first-aid-plus"
     case firstAidCheck = "first-aid-check"
@@ -1331,6 +1390,12 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case garageLock = "garage-lock"
     case garbageTruck = "garbage-truck"
     case gasCan = "gas-can"
+    case gasDetector = "gas-detector"
+    case gasDetectorCheck = "gas-detector-check"
+    case gasDetectorX = "gas-detector-x"
+    case gasDetectorAlert = "gas-detector-alert"
+    case gasDetectorCog = "gas-detector-cog"
+    case gasDetectorOff = "gas-detector-off"
     case gasStation = "gas-station"
     case gauge
     case gaugePlus = "gauge-plus"
@@ -1343,6 +1408,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case gemCheck = "gem-check"
     case gemStar = "gem-star"
     case gemSparkle = "gem-sparkle"
+    case geofence
     case ghost
     case giftBag = "gift-bag"
     case giftBagPlus = "gift-bag-plus"
@@ -1513,6 +1579,13 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case hotelHeart = "hotel-heart"
     case hotelStar = "hotel-star"
     case hourglass
+    case humidifier
+    case humidifierCheck = "humidifier-check"
+    case humidifierX = "humidifier-x"
+    case humidifierAlert = "humidifier-alert"
+    case humidifierCog = "humidifier-cog"
+    case humidifierOff = "humidifier-off"
+    case hygrometer
     case iceCream = "ice-cream"
     case iceCreamHeart = "ice-cream-heart"
     case icePop = "ice-pop"
@@ -1584,6 +1657,32 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case invoiceClock = "invoice-clock"
     case invoiceAlert = "invoice-alert"
     case invoiceLock = "invoice-lock"
+    case iotCloud = "iot-cloud"
+    case iotCloudCheck = "iot-cloud-check"
+    case iotCloudX = "iot-cloud-x"
+    case iotCloudAlert = "iot-cloud-alert"
+    case iotCloudLock = "iot-cloud-lock"
+    case iotCloudCog = "iot-cloud-cog"
+    case iotCloudSync = "iot-cloud-sync"
+    case iotDevice = "iot-device"
+    case iotDevicePlus = "iot-device-plus"
+    case iotDeviceCheck = "iot-device-check"
+    case iotDeviceX = "iot-device-x"
+    case iotDeviceAlert = "iot-device-alert"
+    case iotDeviceCog = "iot-device-cog"
+    case iotDeviceOff = "iot-device-off"
+    case iotModule = "iot-module"
+    case iotModuleCheck = "iot-module-check"
+    case iotModuleX = "iot-module-x"
+    case iotModuleAlert = "iot-module-alert"
+    case iotModuleBolt = "iot-module-bolt"
+    case iotModuleCog = "iot-module-cog"
+    case iot
+    case iotPlus = "iot-plus"
+    case iotCheck = "iot-check"
+    case iotX = "iot-x"
+    case iotAlert = "iot-alert"
+    case iotCog = "iot-cog"
     case iron
     case island
     case italic
@@ -1687,6 +1786,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case librarySearch = "library-search"
     case librarySparkle = "library-sparkle"
     case lifebuoy
+    case lightStrip = "light-strip"
     case lightSwitch = "light-switch"
     case lightSwitchCheck = "light-switch-check"
     case lightSwitchClock = "light-switch-clock"
@@ -1787,6 +1887,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case mailsDown = "mails-down"
     case mailsRight = "mails-right"
     case mailsLock = "mails-lock"
+    case maintenancePlan = "maintenance-plan"
     case makeupBrush = "makeup-brush"
     case makeupBrushPlus = "makeup-brush-plus"
     case makeupBrushCheck = "makeup-brush-check"
@@ -1837,6 +1938,8 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case memoryStickDown = "memory-stick-down"
     case menu
     case merge
+    case meshNetwork = "mesh-network"
+    case messageBroker = "message-broker"
     case messageCircle = "message-circle"
     case messageCirclePlus = "message-circle-plus"
     case messageCircleCheck = "message-circle-check"
@@ -1845,12 +1948,14 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case messageCircleHeart = "message-circle-heart"
     case messageCircleLock = "message-circle-lock"
     case messageCircleOff = "message-circle-off"
+    case messageQueue = "message-queue"
     case messageSquare = "message-square"
     case messageSquarePlus = "message-square-plus"
     case messageSquareCheck = "message-square-check"
     case messageSquareX = "message-square-x"
     case messageSquareAlert = "message-square-alert"
     case messageSquareLock = "message-square-lock"
+    case messageTopic = "message-topic"
     case messagesSquare = "messages-square"
     case messagesSquarePlus = "messages-square-plus"
     case messagesSquareCheck = "messages-square-check"
@@ -1927,6 +2032,12 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case mop
     case moreHorizontal = "more-horizontal"
     case moreVertical = "more-vertical"
+    case motionSensor = "motion-sensor"
+    case motionSensorCheck = "motion-sensor-check"
+    case motionSensorX = "motion-sensor-x"
+    case motionSensorAlert = "motion-sensor-alert"
+    case motionSensorCog = "motion-sensor-cog"
+    case motionSensorOff = "motion-sensor-off"
     case motorcycle
     case motorcycleCheck = "motorcycle-check"
     case motorcycleClock = "motorcycle-clock"
@@ -1942,6 +2053,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case mug
     case mugHeart = "mug-heart"
     case mugPlus = "mug-plus"
+    case multiTenant = "multi-tenant"
     case museum
     case museumHeart = "museum-heart"
     case museumStar = "museum-star"
@@ -2103,6 +2215,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case pause
     case paw
     case pawHeart = "paw-heart"
+    case payload
     case pda
     case pdaCheck = "pda-check"
     case pdaX = "pda-x"
@@ -2137,10 +2250,17 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case petBowlCheck = "pet-bowl-check"
     case petBowlClock = "pet-bowl-clock"
     case petBowlHeart = "pet-bowl-heart"
+    case petFeeder = "pet-feeder"
+    case petFeederPlus = "pet-feeder-plus"
+    case petFeederCheck = "pet-feeder-check"
+    case petFeederX = "pet-feeder-x"
+    case petFeederAlert = "pet-feeder-alert"
+    case petFeederClock = "pet-feeder-clock"
     case petFoodBag = "pet-food-bag"
     case petFoodBagPlus = "pet-food-bag-plus"
     case petFoodBagCheck = "pet-food-bag-check"
     case petFoodBagHeart = "pet-food-bag-heart"
+    case petFountain = "pet-fountain"
     case petriDish = "petri-dish"
     case phoneCall = "phone-call"
     case phoneVibrate = "phone-vibrate"
@@ -2241,6 +2361,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case podcastCheck = "podcast-check"
     case podcastDown = "podcast-down"
     case podium
+    case pointTable = "point-table"
     case pointer
     case polaroid
     case policeCar = "police-car"
@@ -2272,6 +2393,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case printerCog = "printer-cog"
     case printerClock = "printer-clock"
     case printerOff = "printer-off"
+    case productManagement = "product-management"
     case projectorScreen = "projector-screen"
     case projectorScreenCheck = "projector-screen-check"
     case projectorScreenX = "projector-screen-x"
@@ -2280,6 +2402,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case projectorCheck = "projector-check"
     case projectorX = "projector-x"
     case projectorCog = "projector-cog"
+    case protocolAdapter = "protocol-adapter"
     case protractor
     case pudding
     case puddingHeart = "pudding-heart"
@@ -2307,6 +2430,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case rainBarrel = "rain-barrel"
     case rainbow
     case rake
+    case rangeHood = "range-hood"
     case razor
     case receipt
     case receiptPlus = "receipt-plus"
@@ -2321,6 +2445,8 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case record
     case redo
     case regex
+    case remoteConfig = "remote-config"
+    case remoteDebug = "remote-debug"
     case remote
     case remotePlus = "remote-plus"
     case remoteCheck = "remote-check"
@@ -2337,6 +2463,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case riceBowl = "rice-bowl"
     case riceBowlHeart = "rice-bowl-heart"
     case riceBowlClock = "rice-bowl-clock"
+    case riceCooker = "rice-cooker"
     case ringLight = "ring-light"
     case ringLightCheck = "ring-light-check"
     case ringLightX = "ring-light-x"
@@ -2350,6 +2477,12 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case robotArmCheck = "robot-arm-check"
     case robotArmCog = "robot-arm-cog"
     case robotArmSparkle = "robot-arm-sparkle"
+    case robotMower = "robot-mower"
+    case robotMowerCheck = "robot-mower-check"
+    case robotMowerX = "robot-mower-x"
+    case robotMowerAlert = "robot-mower-alert"
+    case robotMowerBolt = "robot-mower-bolt"
+    case robotMowerCog = "robot-mower-cog"
     case robotVacuum = "robot-vacuum"
     case robotVacuumCheck = "robot-vacuum-check"
     case robotVacuumX = "robot-vacuum-x"
@@ -2359,6 +2492,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case rocketCheck = "rocket-check"
     case rocketClock = "rocket-clock"
     case rockingChair = "rocking-chair"
+    case rolePermission = "role-permission"
     case rollerSkate = "roller-skate"
     case rollingPin = "rolling-pin"
     case rotaryPhone = "rotary-phone"
@@ -2388,6 +2522,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case rssOff = "rss-off"
     case rubyText = "ruby-text"
     case rubyTextOff = "ruby-text-off"
+    case ruleEngine = "rule-engine"
     case ruler
     case runningShoe = "running-shoe"
     case safe
@@ -2414,6 +2549,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case saveLock = "save-lock"
     case saw
     case saxophone
+    case scadaScreen = "scada-screen"
     case scale
     case scalpel
     case scanBarcode = "scan-barcode"
@@ -2441,6 +2577,8 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case scarfPlus = "scarf-plus"
     case scarfCheck = "scarf-check"
     case scarfHeart = "scarf-heart"
+    case sceneAutomation = "scene-automation"
+    case scheduledTask = "scheduled-task"
     case schoolBell = "school-bell"
     case schoolBus = "school-bus"
     case school
@@ -2479,6 +2617,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case sendClock = "send-clock"
     case sendX = "send-x"
     case sendAlert = "send-alert"
+    case serialPort = "serial-port"
     case serverRack = "server-rack"
     case serverRackCheck = "server-rack-check"
     case serverRackX = "server-rack-x"
@@ -2604,10 +2743,33 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case smartGlassesX = "smart-glasses-x"
     case smartGlassesSparkle = "smart-glasses-sparkle"
     case smartGlassesOff = "smart-glasses-off"
+    case smartHome = "smart-home"
+    case smartHomePlus = "smart-home-plus"
+    case smartHomeCheck = "smart-home-check"
+    case smartHomeAlert = "smart-home-alert"
+    case smartHomeLock = "smart-home-lock"
+    case smartHomeCog = "smart-home-cog"
+    case smartHomeOff = "smart-home-off"
+    case smartHub = "smart-hub"
+    case smartHubPlus = "smart-hub-plus"
+    case smartHubCheck = "smart-hub-check"
+    case smartHubX = "smart-hub-x"
+    case smartHubAlert = "smart-hub-alert"
+    case smartHubCog = "smart-hub-cog"
+    case smartHubOff = "smart-hub-off"
+    case smartKnob = "smart-knob"
     case smartLock = "smart-lock"
     case smartLockCheck = "smart-lock-check"
     case smartLockX = "smart-lock-x"
     case smartLockAlert = "smart-lock-alert"
+    case smartPlug = "smart-plug"
+    case smartPlugPlus = "smart-plug-plus"
+    case smartPlugCheck = "smart-plug-check"
+    case smartPlugX = "smart-plug-x"
+    case smartPlugBolt = "smart-plug-bolt"
+    case smartPlugClock = "smart-plug-clock"
+    case smartPlugCog = "smart-plug-cog"
+    case smartPlugOff = "smart-plug-off"
     case smartSpeaker = "smart-speaker"
     case smartSpeakerPlus = "smart-speaker-plus"
     case smartSpeakerCheck = "smart-speaker-check"
@@ -2615,6 +2777,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case smartSpeakerSparkle = "smart-speaker-sparkle"
     case smartSpeakerCog = "smart-speaker-cog"
     case smartSpeakerOff = "smart-speaker-off"
+    case smartValve = "smart-valve"
     case smartphone
     case smartphoneCheck = "smartphone-check"
     case smartphoneX = "smartphone-x"
@@ -2647,6 +2810,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case sofa
     case sofaPlus = "sofa-plus"
     case sofaHeart = "sofa-heart"
+    case soilSensor = "soil-sensor"
     case solarPanel = "solar-panel"
     case solarPanelBolt = "solar-panel-bolt"
     case solarPanelCheck = "solar-panel-check"
@@ -2670,6 +2834,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case split
     case spotlight
     case sprayCan = "spray-can"
+    case sprinkler
     case sprout
     case squareArrowDown = "square-arrow-down"
     case squareArrowLeft = "square-arrow-left"
@@ -2735,6 +2900,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case stylus
     case stylusCheck = "stylus-check"
     case stylusX = "stylus-x"
+    case subDevice = "sub-device"
     case submarine
     case `subscript`
     case subtitles
@@ -2818,6 +2984,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case taxiX = "taxi-x"
     case taxiClock = "taxi-clock"
     case teapot
+    case telemetry
     case telescope
     case tennisBall = "tennis-ball"
     case tent
@@ -2844,6 +3011,8 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case thermostatClock = "thermostat-clock"
     case thermostatCog = "thermostat-cog"
     case thermostatOff = "thermostat-off"
+    case thingModel = "thing-model"
+    case threshold
     case thumbsDown = "thumbs-down"
     case thumbsUp = "thumbs-up"
     case ticket
@@ -2853,6 +3022,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case ticketClock = "ticket-clock"
     case ticketStar = "ticket-star"
     case ticketHeart = "ticket-heart"
+    case timeSeries = "time-series"
     case timer
     case tire
     case toaster
@@ -3034,6 +3204,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case vaultLock = "vault-lock"
     case vaultX = "vault-x"
     case vernierCaliper = "vernier-caliper"
+    case versionRollback = "version-rollback"
     case vhsTape = "vhs-tape"
     case vhsTapePlus = "vhs-tape-plus"
     case vhsTapeCheck = "vhs-tape-check"
@@ -3045,6 +3216,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case videoCallClock = "video-call-clock"
     case videoCallLock = "video-call-lock"
     case videoCallOff = "video-call-off"
+    case videoIntercom = "video-intercom"
     case video
     case videoPlus = "video-plus"
     case videoCheck = "video-check"
@@ -3104,10 +3276,20 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case watchHeart = "watch-heart"
     case watchBolt = "watch-bolt"
     case waterCooler = "water-cooler"
+    case waterHeater = "water-heater"
+    case waterLeakSensor = "water-leak-sensor"
+    case waterLeakSensorCheck = "water-leak-sensor-check"
+    case waterLeakSensorX = "water-leak-sensor-x"
+    case waterLeakSensorAlert = "water-leak-sensor-alert"
+    case waterLeakSensorCog = "water-leak-sensor-cog"
+    case waterLeakSensorOff = "water-leak-sensor-off"
+    case waterMeter = "water-meter"
+    case waterPurifier = "water-purifier"
     case wateringCan = "watering-can"
     case wateringCanClock = "watering-can-clock"
     case watermelon
     case waves
+    case weatherStation = "weather-station"
     case webcam
     case webcamCheck = "webcam-check"
     case webcamX = "webcam-x"
@@ -3151,6 +3333,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case wirelessChargerCheck = "wireless-charger-check"
     case wirelessChargerX = "wireless-charger-x"
     case wirelessChargerAlert = "wireless-charger-alert"
+    case workOrder = "work-order"
     case workflow
     case workflowPlus = "workflow-plus"
     case workflowCheck = "workflow-check"
@@ -3184,23 +3367,31 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case activity
     case adultContent = "adult-content"
     case airConditioner = "air-conditioner"
+    case airFryer = "air-fryer"
+    case airPurifier = "air-purifier"
+    case airQualityMonitor = "air-quality-monitor"
     case airplay
     case alarmClockCheck = "alarm-clock-check"
     case alarmClock = "alarm-clock"
+    case alarmLog = "alarm-log"
+    case alarmRule = "alarm-rule"
     case alignCenter = "align-center"
     case alignJustify = "align-justify"
     case alignLeft = "align-left"
     case alignRight = "align-right"
+    case allowlist
     case ambulance
     case americanFootball = "american-football"
     case anchor
     case angry
     case antenna
     case aperture
+    case apiGateway = "api-gateway"
     case appWindow = "app-window"
     case appWindows = "app-windows"
     case appearance
     case apple
+    case approval
     case archive
     case armchair
     case arrowLeftRight = "arrow-left-right"
@@ -3227,6 +3418,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case basket
     case basketball
     case bath
+    case batteryBackup = "battery-backup"
     case batteryCharging = "battery-charging"
     case batteryFull = "battery-full"
     case batteryLow = "battery-low"
@@ -3294,6 +3486,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case camera
     case camperVan = "camper-van"
     case campfire
+    case canaryRelease = "canary-release"
     case candle
     case candy
     case carFront = "car-front"
@@ -3304,6 +3497,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case castle
     case cat
     case cctv
+    case ceilingFan = "ceiling-fan"
     case certificate
     case chair
     case charger
@@ -3342,6 +3536,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case circlePlus = "circle-plus"
     case circleX = "circle-x"
     case circuitBoard = "circuit-board"
+    case circuitBreaker = "circuit-breaker"
     case clapperboard
     case clipboardCheck = "clipboard-check"
     case clipboardPaste = "clipboard-paste"
@@ -3377,14 +3572,17 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case columns
     case comb
     case combinationLock = "combination-lock"
+    case commandDownlink = "command-downlink"
     case command
     case compass
     case component
     case conciergeBell = "concierge-bell"
+    case conditionBranch = "condition-branch"
     case construction
     case contactBook = "contact-book"
     case contact
     case contract
+    case controlPanel = "control-panel"
     case cookie
     case cookingPot = "cooking-pot"
     case copy
@@ -3402,25 +3600,48 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case currencyDollar = "currency-dollar"
     case currencyYuan = "currency-yuan"
     case cursor
+    case curtains
+    case dataCollection = "data-collection"
+    case dataForwarding = "data-forwarding"
+    case dataScreen = "data-screen"
+    case dataUsage = "data-usage"
     case databasePlus = "database-plus"
     case database
+    case dehumidifier
     case delete
     case deskLamp = "desk-lamp"
     case desktop
     case detective
+    case deviceCalibration = "device-calibration"
+    case deviceDiagnosis = "device-diagnosis"
+    case deviceGroup = "device-group"
+    case deviceInspection = "device-inspection"
+    case deviceKey = "device-key"
+    case deviceMap = "device-map"
+    case deviceOffline = "device-offline"
+    case deviceOnline = "device-online"
+    case devicePairing = "device-pairing"
+    case deviceProvisioning = "device-provisioning"
+    case deviceRestart = "device-restart"
+    case deviceShadow = "device-shadow"
+    case deviceSimulator = "device-simulator"
     case dialPad = "dial-pad"
     case dice
+    case digitalTwin = "digital-twin"
     case directions
     case disc
+    case dishwasher
     case dock
     case dog
     case donut
     case doorOpen = "door-open"
+    case doorSensor = "door-sensor"
     case door
     case doorbell
     case download
     case drawingTablet = "drawing-tablet"
     case drill
+    case driverManager = "driver-manager"
     case drone
     case droplet
     case droplets
@@ -3428,19 +3649,26 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case dumbbell
     case eReader = "e-reader"
     case earbuds
+    case edgeComputing = "edge-computing"
     case egg
     case eject
+    case electricityMeter = "electricity-meter"
+    case energyAnalysis = "energy-analysis"
     case equalizer
     case eraser
     case ethernetPort = "ethernet-port"
     case evCharger = "ev-charger"
+    case eventLog = "event-log"
     case expand
     case externalLink = "external-link"
     case eyeOff = "eye-off"
     case eye
+    case factoryReset = "factory-reset"
     case factory
     case fan
     case fastForward = "fast-forward"
+    case faucet
+    case fieldbus
     case fileArchive = "file-archive"
     case fileAudio = "file-audio"
     case fileChart = "file-chart"
@@ -3469,6 +3697,8 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case fireHydrant = "fire-hydrant"
     case fireTruck = "fire-truck"
     case fireplace
+    case firmwareUpdate = "firmware-update"
+    case firmware
     case firstAid = "first-aid"
     case fish
     case fitnessBand = "fitness-band"
@@ -3502,9 +3732,11 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case gamepad
     case garage
     case gasCan = "gas-can"
+    case gasDetector = "gas-detector"
     case gasStation = "gas-station"
     case gauge
     case gem
+    case geofence
     case ghost
     case gift
     case gitBranch = "git-branch"
@@ -3539,6 +3771,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case heartCircle = "heart-circle"
     case heartPulse = "heart-pulse"
     case heart
+    case heater
     case heatmap
     case helicopter
     case highlighter
@@ -3551,6 +3784,8 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case hotAirBalloon = "hot-air-balloon"
     case hotel
     case hourglass
+    case humidifier
+    case hygrometer
     case iceCream = "ice-cream"
     case icePop = "ice-pop"
     case idBadge = "id-badge"
@@ -3567,8 +3802,13 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case info
     case inspect
     case invoice
+    case iotCloud = "iot-cloud"
+    case iotDevice = "iot-device"
+    case iotModule = "iot-module"
+    case iot
     case iron
     case italic
+    case itemTracker = "item-tracker"
     case joystick
     case jukebox
     case kanban
@@ -3579,6 +3819,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case key
     case keyboard
     case ladder
+    case lampCeiling = "lamp-ceiling"
     case lamp
     case landmark
     case lantern
@@ -3592,6 +3833,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case leaf
     case library
     case lifebuoy
+    case lightStrip = "light-strip"
     case lightSwitch = "light-switch"
     case lightbulb
     case lighthouse
@@ -3601,6 +3843,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case listOrdered = "list-ordered"
     case listTodo = "list-todo"
     case list
+    case litterBox = "litter-box"
     case live
     case loader
     case locationArrow = "location-arrow"
@@ -3618,6 +3861,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case mail
     case mailbox
     case mails
+    case maintenancePlan = "maintenance-plan"
     case mapPinCheck = "map-pin-check"
     case mapPinPlus = "map-pin-plus"
     case mapPin = "map-pin"
@@ -3630,10 +3874,14 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case meh
     case memoryStick = "memory-stick"
     case menu
+    case meshNetwork = "mesh-network"
+    case messageBroker = "message-broker"
     case messageCircleHeart = "message-circle-heart"
     case messageCircle = "message-circle"
+    case messageQueue = "message-queue"
     case messageSquarePlus = "message-square-plus"
     case messageSquare = "message-square"
+    case messageTopic = "message-topic"
     case messagesSquare = "messages-square"
     case metronome
     case micVocal = "mic-vocal"
@@ -3650,6 +3898,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case moonStar = "moon-star"
     case moon
     case moreHorizontal = "more-horizontal"
+    case motionSensor = "motion-sensor"
     case motorcycle
     case mountain
     case mousePointerClick = "mouse-pointer-click"
@@ -3657,6 +3906,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case move
     case muffin
     case mug
+    case multiTenant = "multi-tenant"
     case museum
     case mushroom
     case music2 = "music-2"
@@ -3696,12 +3946,15 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case password
     case pause
     case paw
+    case payload
     case penTool = "pen-tool"
     case pen
     case pencil
     case percent
     case perfume
     case personStanding = "person-standing"
+    case petFeeder = "pet-feeder"
+    case petFountain = "pet-fountain"
     case phoneCall = "phone-call"
     case phoneIncoming = "phone-incoming"
     case phoneOff = "phone-off"
@@ -3732,6 +3985,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case plusSquare = "plus-square"
     case podcast
     case podium
+    case pointTable = "point-table"
     case polaroid
     case policeCar = "police-car"
     case popcorn
@@ -3740,8 +3994,10 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case presentation
     case printer3d = "printer-3d"
     case printer
+    case productManagement = "product-management"
     case projectorScreen = "projector-screen"
     case projector
+    case protocolAdapter = "protocol-adapter"
     case puzzle
     case pyramid
     case qrCode = "qr-code"
@@ -3752,9 +4008,12 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case radioTower = "radio-tower"
     case radio
     case rainbow
+    case rangeHood = "range-hood"
     case receipt
     case redo
     case regex
+    case remoteConfig = "remote-config"
+    case remoteDebug = "remote-debug"
     case remote
     case removeFormatting = "remove-formatting"
     case repeat1 = "repeat-1"
@@ -3762,9 +4021,14 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case reply
     case retroComputer = "retro-computer"
     case rewind
+    case riceCooker = "rice-cooker"
     case ringLight = "ring-light"
     case road
+    case robotArm = "robot-arm"
+    case robotMower = "robot-mower"
+    case robotVacuum = "robot-vacuum"
     case rocket
+    case rolePermission = "role-permission"
     case rollingPin = "rolling-pin"
     case rotaryPhone = "rotary-phone"
     case rotateCcw = "rotate-ccw"
@@ -3773,18 +4037,23 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case router
     case rows
     case rss
+    case ruleEngine = "rule-engine"
     case ruler
     case sailboat
     case salad
     case saltShaker = "salt-shaker"
+    case satelliteDish = "satellite-dish"
     case save
     case saw
+    case scadaScreen = "scada-screen"
     case scale
     case scanBarcode = "scan-barcode"
     case scanFace = "scan-face"
     case scanQr = "scan-qr"
     case scanText = "scan-text"
     case scanner
+    case sceneAutomation = "scene-automation"
+    case scheduledTask = "scheduled-task"
     case schoolBell = "school-bell"
     case school
     case scissors
@@ -3798,6 +4067,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case securityKey = "security-key"
     case sendHorizontal = "send-horizontal"
     case send
+    case serialPort = "serial-port"
     case serverRack = "server-rack"
     case server
     case settings
@@ -3836,16 +4106,26 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case sliders
     case slideshow
     case smartBulb = "smart-bulb"
+    case smartGlasses = "smart-glasses"
+    case smartHome = "smart-home"
+    case smartHub = "smart-hub"
+    case smartKnob = "smart-knob"
     case smartLock = "smart-lock"
+    case smartPlug = "smart-plug"
+    case smartSpeaker = "smart-speaker"
+    case smartValve = "smart-valve"
     case smartphoneCharging = "smartphone-charging"
     case smartphone
     case smile
+    case smokeDetector = "smoke-detector"
     case snowflake
     case snowman
     case soap
     case soccerBall = "soccer-ball"
     case socket
     case sofa
+    case soilSensor = "soil-sensor"
+    case solarPanel = "solar-panel"
     case sort
     case soup
     case sparkle
@@ -3856,6 +4136,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case spiritLevel = "spirit-level"
     case splitView = "split-view"
     case sprayCan = "spray-can"
+    case sprinkler
     case sprout
     case squareArrowDown = "square-arrow-down"
     case squareArrowLeft = "square-arrow-left"
@@ -3883,6 +4164,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case streetLamp = "street-lamp"
     case strikethrough
     case stylus
+    case subDevice = "sub-device"
     case submarine
     case subtitles
     case subway
@@ -3901,6 +4183,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case tapeMeasure = "tape-measure"
     case target
     case taxi
+    case telemetry
     case telescope
     case tennisBall = "tennis-ball"
     case tent
@@ -3912,8 +4195,12 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case textSize = "text-size"
     case thermometer
     case thermos
+    case thermostat
+    case thingModel = "thing-model"
+    case threshold
     case ticket
     case tickets
+    case timeSeries = "time-series"
     case timerOff = "timer-off"
     case timer
     case toaster
@@ -3962,7 +4249,9 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case van
     case variable
     case vault
+    case versionRollback = "version-rollback"
     case videoCall = "video-call"
+    case videoIntercom = "video-intercom"
     case videoLibrary = "video-library"
     case videoOff = "video-off"
     case video
@@ -3980,8 +4269,13 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case warehouse
     case washingMachine = "washing-machine"
     case watch
+    case waterHeater = "water-heater"
+    case waterLeakSensor = "water-leak-sensor"
+    case waterMeter = "water-meter"
+    case waterPurifier = "water-purifier"
     case waves
     case waypoints
+    case weatherStation = "weather-station"
     case webcam
     case weightScale = "weight-scale"
     case wheelchair
@@ -3993,6 +4287,7 @@ public enum KubaiDuotoneName: String, CaseIterable, Sendable {
     case windowFrame = "window-frame"
     case wine
     case wirelessCharger = "wireless-charger"
+    case workOrder = "work-order"
     case workflow
     case wrapText = "wrap-text"
     case wrench
@@ -4012,6 +4307,9 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case ad
     case adultContent = "adult-content"
     case airConditioner = "air-conditioner"
+    case airFryer = "air-fryer"
+    case airPurifier = "air-purifier"
+    case airQualityMonitor = "air-quality-monitor"
     case airplayAudio = "airplay-audio"
     case airplay
     case alarmClockCheck = "alarm-clock-check"
@@ -4019,6 +4317,8 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case alarmClockOff = "alarm-clock-off"
     case alarmClockPlus = "alarm-clock-plus"
     case alarmClock = "alarm-clock"
+    case alarmLog = "alarm-log"
+    case alarmRule = "alarm-rule"
     case album
     case alignCenterHorizontal = "align-center-horizontal"
     case alignCenterVertical = "align-center-vertical"
@@ -4037,6 +4337,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case alignVerticalDistributeCenter = "align-vertical-distribute-center"
     case alignVerticalJustifyCenter = "align-vertical-justify-center"
     case alignVerticalSpaceBetween = "align-vertical-space-between"
+    case allowlist
     case ambulance
     case americanFootball = "american-football"
     case ampersand
@@ -4046,12 +4347,14 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case antenna
     case anvil
     case aperture
+    case apiGateway = "api-gateway"
     case appWindowAi = "app-window-ai"
     case appWindowMac = "app-window-mac"
     case appWindow = "app-window"
     case appWindows = "app-windows"
     case appearance
     case apple
+    case approval
     case apps
     case archiveAi = "archive-ai"
     case archiveX = "archive-x"
@@ -4124,6 +4427,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case basket
     case basketball
     case bath
+    case batteryBackup = "battery-backup"
     case batteryCharging = "battery-charging"
     case batteryEmpty = "battery-empty"
     case batteryLow = "battery-low"
@@ -4249,6 +4553,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case camera
     case camperVan = "camper-van"
     case campfire
+    case canaryRelease = "canary-release"
     case candle
     case canoe
     case captionsOff = "captions-off"
@@ -4268,6 +4573,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case cat
     case cctvOff = "cctv-off"
     case cctv
+    case ceilingFan = "ceiling-fan"
     case certificate
     case chair
     case chaiseLongue = "chaise-longue"
@@ -4357,6 +4663,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case circleYuan = "circle-yuan"
     case circle
     case circuitBoard = "circuit-board"
+    case circuitBreaker = "circuit-breaker"
     case clapperboardAi = "clapperboard-ai"
     case clapperboard
     case clipboardAi = "clipboard-ai"
@@ -4411,6 +4718,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case cocktail
     case codeAi = "code-ai"
     case code
+    case coffeeMachine = "coffee-machine"
     case coffee
     case coin
     case coins
@@ -4419,6 +4727,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case columns
     case comb
     case combinationLock = "combination-lock"
+    case commandDownlink = "command-downlink"
     case command
     case compass3 = "compass-3"
     case compassDrawing = "compass-drawing"
@@ -4426,6 +4735,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case component
     case computer
     case conciergeBell = "concierge-bell"
+    case conditionBranch = "condition-branch"
     case cone
     case conferenceCamera = "conference-camera"
     case construction
@@ -4436,6 +4746,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case contractAi = "contract-ai"
     case contract
     case contrast
+    case controlPanel = "control-panel"
     case cookie
     case cookingPotAi = "cooking-pot-ai"
     case cookingPot = "cooking-pot"
@@ -4488,6 +4799,10 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case cylinder
     case dPad = "d-pad"
     case dartboard
+    case dataCollection = "data-collection"
+    case dataForwarding = "data-forwarding"
+    case dataScreen = "data-screen"
+    case dataUsage = "data-usage"
     case databaseAi = "database-ai"
     case databaseBackup = "database-backup"
     case databaseCheck = "database-check"
@@ -4496,10 +4811,24 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case databaseX = "database-x"
     case databaseZap = "database-zap"
     case database
+    case dehumidifier
     case delete
     case deskLamp = "desk-lamp"
     case desktop
     case detective
+    case deviceCalibration = "device-calibration"
+    case deviceDiagnosis = "device-diagnosis"
+    case deviceGroup = "device-group"
+    case deviceInspection = "device-inspection"
+    case deviceKey = "device-key"
+    case deviceMap = "device-map"
+    case deviceOffline = "device-offline"
+    case deviceOnline = "device-online"
+    case devicePairing = "device-pairing"
+    case deviceProvisioning = "device-provisioning"
+    case deviceRestart = "device-restart"
+    case deviceShadow = "device-shadow"
+    case deviceSimulator = "device-simulator"
     case diagramFlowHorizontal = "diagram-flow-horizontal"
     case diagramFlowVertical = "diagram-flow-vertical"
     case diagramSankey = "diagram-sankey"
@@ -4510,6 +4839,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case diamond
     case dice
     case diff
+    case digitalTwin = "digital-twin"
     case directions
     case disc
     case dishwasher
@@ -4520,12 +4850,15 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case dog
     case donut
     case doorOpen = "door-open"
+    case doorSensor = "door-sensor"
     case door
     case doorbell
     case dot
     case downloadAi = "download-ai"
     case download
     case drill
+    case driverManager = "driver-manager"
+    case drone
     case dropletOff = "droplet-off"
     case droplet
     case droplets
@@ -4535,8 +4868,11 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case ear
     case earbuds
     case eclipse
+    case edgeComputing = "edge-computing"
     case egg
     case eject
+    case electricityMeter = "electricity-meter"
+    case energyAnalysis = "energy-analysis"
     case equalNot = "equal-not"
     case equal
     case equalizer
@@ -4546,6 +4882,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case evChargerCheck = "ev-charger-check"
     case evChargerOff = "ev-charger-off"
     case evCharger = "ev-charger"
+    case eventLog = "event-log"
     case exclamationMark = "exclamation-mark"
     case expandAi = "expand-ai"
     case expand
@@ -4559,6 +4896,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case eye
     case faceMask = "face-mask"
     case factoryAi = "factory-ai"
+    case factoryReset = "factory-reset"
     case factory
     case fanOff = "fan-off"
     case fan
@@ -4566,6 +4904,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case faucet
     case feather
     case ferrisWheel = "ferris-wheel"
+    case fieldbus
     case fileArchive = "file-archive"
     case fileAudio = "file-audio"
     case fileBox = "file-box"
@@ -4610,6 +4949,8 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case fingerprint
     case fireTruck = "fire-truck"
     case fireplace
+    case firmwareUpdate = "firmware-update"
+    case firmware
     case firstAid = "first-aid"
     case fish
     case fitnessBand = "fitness-band"
@@ -4682,10 +5023,12 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case gapVertical = "gap-vertical"
     case garage
     case gasCan = "gas-can"
+    case gasDetector = "gas-detector"
     case gaugeAi = "gauge-ai"
     case gauge
     case gemEmerald = "gem-emerald"
     case gem
+    case geofence
     case ghost
     case giftAi = "gift-ai"
     case giftBag = "gift-bag"
@@ -4778,7 +5121,9 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case hotAirBalloon = "hot-air-balloon"
     case hotel
     case hourglass
+    case humidifier
     case hurricane
+    case hygrometer
     case iceCreamBowl = "ice-cream-bowl"
     case iceCream = "ice-cream"
     case icePop = "ice-pop"
@@ -4809,6 +5154,10 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case invoiceCheck = "invoice-check"
     case invoiceX = "invoice-x"
     case invoice
+    case iotCloud = "iot-cloud"
+    case iotDevice = "iot-device"
+    case iotModule = "iot-module"
+    case iot
     case iron
     case italic
     case itemTracker = "item-tracker"
@@ -4865,6 +5214,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case library
     case lifebuoy
     case ligature
+    case lightStrip = "light-strip"
     case lightSwitch = "light-switch"
     case lightbulbAi = "lightbulb-ai"
     case lightbulbOff = "lightbulb-off"
@@ -4890,6 +5240,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case listView = "list-view"
     case listX = "list-x"
     case list
+    case litterBox = "litter-box"
     case livePhoto = "live-photo"
     case live
     case loaderCircle = "loader-circle"
@@ -4928,6 +5279,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case mail
     case mailbox
     case mails
+    case maintenancePlan = "maintenance-plan"
     case mapAi = "map-ai"
     case mapMinus = "map-minus"
     case mapPinAi = "map-pin-ai"
@@ -4954,6 +5306,8 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case memoryStick = "memory-stick"
     case menu
     case merge
+    case meshNetwork = "mesh-network"
+    case messageBroker = "message-broker"
     case messageCircleAi = "message-circle-ai"
     case messageCircleHeart = "message-circle-heart"
     case messageCircleOff = "message-circle-off"
@@ -4962,6 +5316,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case messageCircleReply = "message-circle-reply"
     case messageCircleX = "message-circle-x"
     case messageCircle = "message-circle"
+    case messageQueue = "message-queue"
     case messageSquareAi = "message-square-ai"
     case messageSquareCode = "message-square-code"
     case messageSquareDiff = "message-square-diff"
@@ -4978,6 +5333,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case messageSquareWarning = "message-square-warning"
     case messageSquareX = "message-square-x"
     case messageSquare = "message-square"
+    case messageTopic = "message-topic"
     case messagesSquare = "messages-square"
     case messages
     case metronome
@@ -5007,6 +5363,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case moreHorizontal = "more-horizontal"
     case moreVertical = "more-vertical"
     case mortarPestle = "mortar-pestle"
+    case motionSensor = "motion-sensor"
     case motorcycle
     case mountainSnow = "mountain-snow"
     case mountain
@@ -5021,6 +5378,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case moveVertical = "move-vertical"
     case move
     case mug
+    case multiTenant = "multi-tenant"
     case mushroom
     case music2 = "music-2"
     case musicAi = "music-ai"
@@ -5092,6 +5450,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case password
     case pause
     case paw
+    case payload
     case pcCase = "pc-case"
     case penOff = "pen-off"
     case penToolAi = "pen-tool-ai"
@@ -5112,6 +5471,8 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case personStanding = "person-standing"
     case personWalking = "person-walking"
     case personWaving = "person-waving"
+    case petFeeder = "pet-feeder"
+    case petFountain = "pet-fountain"
     case petriDish = "petri-dish"
     case phoneAi = "phone-ai"
     case phoneCall = "phone-call"
@@ -5162,6 +5523,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case podcastAi = "podcast-ai"
     case podcast
     case podium
+    case pointTable = "point-table"
     case pointer
     case policeCar = "police-car"
     case posTerminal = "pos-terminal"
@@ -5172,8 +5534,10 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case printerCheck = "printer-check"
     case printerX = "printer-x"
     case printer
+    case productManagement = "product-management"
     case projectorScreen = "projector-screen"
     case projector
+    case protocolAdapter = "protocol-adapter"
     case protractor
     case puzzleAi = "puzzle-ai"
     case puzzle
@@ -5188,6 +5552,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case radio
     case rainbow
     case rake
+    case rangeHood = "range-hood"
     case ratio
     case receiptAi = "receipt-ai"
     case receipt
@@ -5199,6 +5564,8 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case redo2 = "redo-2"
     case redo
     case regex
+    case remoteConfig = "remote-config"
+    case remoteDebug = "remote-debug"
     case remote
     case removeFormatting = "remove-formatting"
     case repeat1 = "repeat-1"
@@ -5209,11 +5576,15 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case replyAll = "reply-all"
     case reply
     case rewind
+    case riceCooker = "rice-cooker"
     case ringLight = "ring-light"
     case road
+    case robotArm = "robot-arm"
+    case robotMower = "robot-mower"
     case robotVacuum = "robot-vacuum"
     case rocketAi = "rocket-ai"
     case rocket
+    case rolePermission = "role-permission"
     case rotate3d = "rotate-3d"
     case rotateCcw = "rotate-ccw"
     case rotateCw = "rotate-cw"
@@ -5225,6 +5596,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case rows
     case rss
     case rubberStamp = "rubber-stamp"
+    case ruleEngine = "rule-engine"
     case ruler
     case runningShoe = "running-shoe"
     case safe
@@ -5234,6 +5606,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case satellite
     case saveAll = "save-all"
     case save
+    case scadaScreen = "scada-screen"
     case scale3d = "scale-3d"
     case scale
     case scalingAi = "scaling-ai"
@@ -5253,6 +5626,8 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case scanUser = "scan-user"
     case scan
     case scanner
+    case sceneAutomation = "scene-automation"
+    case scheduledTask = "scheduled-task"
     case schoolBell = "school-bell"
     case school
     case scissorsAi = "scissors-ai"
@@ -5278,6 +5653,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case send
     case separatorHorizontal = "separator-horizontal"
     case separatorVertical = "separator-vertical"
+    case serialPort = "serial-port"
     case serverAi = "server-ai"
     case serverCrash = "server-crash"
     case serverNas = "server-nas"
@@ -5350,8 +5726,15 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case slidersVertical = "sliders-vertical"
     case sliders
     case slideshow
+    case smartBulb = "smart-bulb"
+    case smartGlasses = "smart-glasses"
+    case smartHome = "smart-home"
+    case smartHub = "smart-hub"
+    case smartKnob = "smart-knob"
     case smartLock = "smart-lock"
+    case smartPlug = "smart-plug"
     case smartSpeaker = "smart-speaker"
+    case smartValve = "smart-valve"
     case smartphoneAi = "smartphone-ai"
     case smartphoneCharging = "smartphone-charging"
     case smartphoneNfc = "smartphone-nfc"
@@ -5364,6 +5747,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case soccerBall = "soccer-ball"
     case socket
     case sofa
+    case soilSensor = "soil-sensor"
     case solarPanel = "solar-panel"
     case sort
     case soup
@@ -5383,6 +5767,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case splitView = "split-view"
     case split
     case sprayCan = "spray-can"
+    case sprinkler
     case sprout
     case squareActivity = "square-activity"
     case squareArrowDown = "square-arrow-down"
@@ -5443,6 +5828,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case strikethrough
     case strokeWidth = "stroke-width"
     case stylus
+    case subDevice = "sub-device"
     case submarine
     case `subscript`
     case subtitlesAi = "subtitles-ai"
@@ -5480,6 +5866,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case target
     case taxi
     case teapot
+    case telemetry
     case telescopeAi = "telescope-ai"
     case telescope
     case tennisBall = "tennis-ball"
@@ -5502,11 +5889,14 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case thermometerSun = "thermometer-sun"
     case thermometer
     case thermostat
+    case thingModel = "thing-model"
+    case threshold
     case thumbsDown = "thumbs-down"
     case thumbsUpAi = "thumbs-up-ai"
     case thumbsUp = "thumbs-up"
     case ticket
     case tickets
+    case timeSeries = "time-series"
     case timeline
     case timerAi = "timer-ai"
     case timerOff = "timer-off"
@@ -5605,8 +5995,10 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case vectorPolygon = "vector-polygon"
     case vectorSquare = "vector-square"
     case venus
+    case versionRollback = "version-rollback"
     case videoAi = "video-ai"
     case videoCall = "video-call"
+    case videoIntercom = "video-intercom"
     case videoLibrary = "video-library"
     case videoOff = "video-off"
     case video
@@ -5622,6 +6014,7 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case volumeX = "volume-x"
     case volume
     case vote
+    case vrHeadset = "vr-headset"
     case walker
     case walkieTalkie = "walkie-talkie"
     case walletCards = "wallet-cards"
@@ -5633,8 +6026,13 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case washingMachine = "washing-machine"
     case watchAi = "watch-ai"
     case watch
+    case waterHeater = "water-heater"
+    case waterLeakSensor = "water-leak-sensor"
+    case waterMeter = "water-meter"
+    case waterPurifier = "water-purifier"
     case waves
     case waypoints
+    case weatherStation = "weather-station"
     case webcamOff = "webcam-off"
     case webcam
     case webhookAi = "webhook-ai"
@@ -5650,12 +6048,14 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
     case wifiOff = "wifi-off"
     case wifi
     case windSnow = "wind-snow"
+    case windTurbine = "wind-turbine"
     case wind
     case windowFrame = "window-frame"
     case wineOff = "wine-off"
     case wine
     case wink
     case wirelessCharger = "wireless-charger"
+    case workOrder = "work-order"
     case workflowAi = "workflow-ai"
     case workflowSteps = "workflow-steps"
     case workflow
@@ -5674,5 +6074,5 @@ public enum KubaiLineName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.40.0"
+    public static let version = "0.41.0"
 }
