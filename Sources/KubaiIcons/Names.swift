@@ -1116,6 +1116,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case fileDiffSearch = "file-diff-search"
     case fileDiffSync = "file-diff-sync"
     case fileDiffSparkle = "file-diff-sparkle"
+    case fileDoc = "file-doc"
     case fileImage = "file-image"
     case fileImagePlus = "file-image-plus"
     case fileImageMinus = "file-image-minus"
@@ -1133,7 +1134,10 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case fileImageSearch = "file-image-search"
     case fileImageSync = "file-image-sync"
     case fileImageSparkle = "file-image-sparkle"
+    case fileMd = "file-md"
+    case fileOfd = "file-ofd"
     case filePdf = "file-pdf"
+    case filePpt = "file-ppt"
     case fileSpreadsheet = "file-spreadsheet"
     case fileSpreadsheetPlus = "file-spreadsheet-plus"
     case fileSpreadsheetMinus = "file-spreadsheet-minus"
@@ -1170,6 +1174,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case fileTextSparkle = "file-text-sparkle"
     case fileTextCog = "file-text-cog"
     case fileTextBolt = "file-text-bolt"
+    case fileTxt = "file-txt"
     case fileVideo = "file-video"
     case fileVideoPlus = "file-video-plus"
     case fileVideoMinus = "file-video-minus"
@@ -1187,6 +1192,7 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case fileVideoSearch = "file-video-search"
     case fileVideoSync = "file-video-sync"
     case fileVideoSparkle = "file-video-sparkle"
+    case fileXls = "file-xls"
     case file
     case filePlus = "file-plus"
     case fileMinus = "file-minus"
@@ -1746,6 +1752,21 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case landmarkSearch = "landmark-search"
     case landmarkLock = "landmark-lock"
     case landmarkCog = "landmark-cog"
+    case languageAr = "language-ar"
+    case languageDe = "language-de"
+    case languageEn = "language-en"
+    case languageEs = "language-es"
+    case languageFr = "language-fr"
+    case languageIt = "language-it"
+    case languageJa = "language-ja"
+    case languageKo = "language-ko"
+    case languagePt = "language-pt"
+    case languageRu = "language-ru"
+    case languageTh = "language-th"
+    case languageTr = "language-tr"
+    case languageVi = "language-vi"
+    case languageZhHans = "language-zh-hans"
+    case languageZhHant = "language-zh-hant"
     case languages
     case languagesCheck = "languages-check"
     case languagesSparkle = "languages-sparkle"
@@ -2999,6 +3020,9 @@ public enum KubaiIconName: String, CaseIterable, Sendable {
     case textCursor = "text-cursor"
     case textSelect = "text-select"
     case textSize = "text-size"
+    case textSplit2 = "text-split-2"
+    case textSplit3 = "text-split-3"
+    case textSplit4 = "text-split-4"
     case textSplit = "text-split"
     case theater
     case thermometer
@@ -6213,5 +6237,5 @@ public enum KubaiLineToggleName: String, CaseIterable, Sendable {
 
 public enum KubaiIcons {
     /// The release these icons come from, the same as the npm packages'.
-    public static let version = "0.42.1"
+    public static let version = "0.43.0"
 }
